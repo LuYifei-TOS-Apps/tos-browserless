@@ -1,7 +1,7 @@
 {
   "id": "browserless",
-  "recipe": "browserless-v1",
-  "version": "2.64.4.1",
+  "recipe": "browserless-v2",
+  "version": "2.64.4.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-browserless#readme",
   "official": "https://www.browserless.io/",
@@ -13,21 +13,21 @@
       "auth": "Browserless contributors",
       "descript": "Render screenshots and PDFs from trusted applications through a Chromium API.",
       "important": "Token-protected API at NAS loopback port 19181. Upstream licensing terms apply.",
-      "release_note": "First TOS release with the Browserless Chromium HTTP and WebSocket interfaces."
+      "release_note": "Declare the non-root numeric identity for every container."
     },
     "zh-cn": {
       "name": "Browserless",
       "auth": "Browserless 贡献者",
       "descript": "通过 Chromium API 为受信任的应用生成截图和 PDF。",
       "important": "API 绑定 NAS 本机回环端口 19181，访问需要令牌。上游许可证条款适用。",
-      "release_note": "首次发布 TOS 版本，提供 Browserless Chromium HTTP 与 WebSocket 接口。"
+      "release_note": "为每个容器声明非 root 的数字 UID 和 GID。"
     },
     "zh-hk": {
       "name": "Browserless",
       "auth": "Browserless 貢獻者",
       "descript": "透過 Chromium API 為受信任的應用程式產生螢幕截圖與 PDF。",
       "important": "API 綁定 NAS 本機回環連接埠 19181，存取需要權杖。上游授權條款適用。",
-      "release_note": "首次發佈 TOS 版本，提供 Browserless Chromium HTTP 與 WebSocket 介面。"
+      "release_note": "為每個容器宣告非 root 的數字 UID 和 GID。"
     }
   }
 }
